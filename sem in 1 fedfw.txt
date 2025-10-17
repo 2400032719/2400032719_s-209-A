@@ -1,0 +1,35 @@
+git init:
+a new Git repository in your project folder.
+
+git add .:
+Adds changes (files/folders) to the staging area before committing.
+
+git commit -m "Initial commit":
+Records the staged changes permanently in the repository with a message.
+
+git branch feature-login:
+Creates a new branch to work on a separate feature without affecting main code.
+
+git checkout feature-login:
+Switches between branches or restores files.
+
+Edit Files (e.g., app.js, style.css):
+You make actual code changes in your files before committing.
+
+git add app.js
+git commit -m "Updated app.js in feature-login branch":
+Stage and save the updated files with a message.
+
+git merge feature-login:
+When both branches edit the same lines, Git asks you to manually fix differences.
+
+git diff
+Shows differences between files, commits, or branches.
+
+git reset:
+Undo commits or unstage files.
+
+git checkout -- <file>:
+Discards local changes in a specific file (reverts to last commit).
+
+
